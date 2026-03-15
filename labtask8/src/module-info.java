@@ -1,0 +1,2 @@
+module labtask8 {
+}
